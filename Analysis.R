@@ -3,7 +3,7 @@ rm(list=ls())
 try(dev.off())
 
 bam.dir='~/Documents/Research/Cech_Lab/DATA/2025-11-14_RNAseq/'
-setwd('~/Documents/Research/Cech_Lab/MANUSCRIPTS/2026_vtRNA-Paper/Figures/RNAseq/')
+setwd('~/Documents/Research/Cech_Lab/MANUSCRIPTS/2026_vtRNA-Paper/RNA_Submission/Initial/Figures/RNAseq/')
 
 ###
 
@@ -441,7 +441,7 @@ legend('left',cex = 0.8,bty = 'n',legend=c('Upregulated','Downregulated','vtRNA 
 
 ### Volcano Plot, KO3
 
-data=data.KO1
+data=data.KO3
 plot.title='HEK293T vs vt1-3 KO'
 bounds=max(abs(data$logFC[is.finite(data$logFC) & is.na(data$logFDR)==F]),na.rm = T)
 #
